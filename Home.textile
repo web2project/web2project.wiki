@@ -1,1 +1,2 @@
-Welcome to the web2project wiki!
+
+As much as this seems like a great place to talk, please follow the discussion on our "forums":http://forums.web2project.net/ or on our "wiki":http://wiki.web2project.net/ or oon our "bug tracker":http://bugs.web2project.net/
