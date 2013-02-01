@@ -1,5 +1,6 @@
 * [[FAQ|https://github.com/web2project/web2project/wiki/Category:FAQ]]
 * [[Release Notes|https://github.com/web2project/web2project/wiki/Category:Release-Notes]]
+* [[Core Modules|https://github.com/web2project/web2project/wiki/Category:Core-Modules]]
 * [[Hook System|https://github.com/web2project/web2project/wiki/Category:Hook-System]]
 * [[Proposals|https://github.com/web2project/web2project/wiki/Category:Proposals]]
 * [[Incomplete Pages|https://github.com/web2project/web2project/wiki/Category:Incomplete]]
