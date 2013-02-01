@@ -44,7 +44,7 @@ From here forward, the Company module will serve as our example due to its simpl
 |-
 | ?m=companies&a=addedit&company_id={n} &nbsp;&nbsp;&nbsp;|| companies/addedit.php || the url to edit an existing CCompany resource identified by the id
 |-
-| ?m=companies&dosql=do_company_aed || companies/do_company_aed.php &nbsp;&nbsp;&nbsp;|| the controller code which receives the POST from the form submission from ?m=companies&a=addedit
+| ?m=companies&dosql=do_company_aed || companies/do_company_aed.php || the controller code which receives the POST from the form submission from ?m=companies&a=addedit
 |-
 | ?m=companies&a=view&company_id={n} || companies/view.php || the url to view the CCompany resource identified by the id;
 |-
