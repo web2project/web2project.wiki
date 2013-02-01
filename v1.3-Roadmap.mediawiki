@@ -4,7 +4,7 @@ The freeze date on this feature set will likely be 31 December 2009.
 
 == Accepted/Planned ==
 
-*  ''Items in this list should have a priority and explanation attached (links to the bug tracker are encouraged).''
+''Items in this list should have a priority and explanation attached (links to the bug tracker are encouraged).''
 
 *  <s>Close major/critical/annoying bugs discovered in v1.2 -- ''6 found as of 26 Dec, 4 resolved for a 1.2.1 release''</s> - included in v1.3
 
@@ -20,7 +20,7 @@ The freeze date on this feature set will likely be 31 December 2009.
 
 == Proposed ==
 
-*  ''Items in this list should have an explanation attached (links to the bug tracker are acceptable) along with who added it when.  This can be accomplished with the "signature" button in the edit panel.''
+''Items in this list should have an explanation attached (links to the bug tracker are acceptable) along with who added it when.  This can be accomplished with the "signature" button in the edit panel.''
 
 *  Build a sample project for the base installation -- [http://bugs.web2project.net/view.php?id=260 260]
 
