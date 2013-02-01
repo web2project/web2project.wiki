@@ -61,5 +61,3 @@ necessary.
 '''unit_tests/reports/'''
 
 Contains the html reports of the unit tests results after the tests have been run. Can be viewed from a browser as an easier to understand version of the results that you will see when running the tests from the command line.
-
-[[Category:Getting Started]]
