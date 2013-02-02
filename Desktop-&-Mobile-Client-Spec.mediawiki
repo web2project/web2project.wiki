@@ -121,7 +121,7 @@ It would be nice if the client:
 
 There are a couple alternative implementations out there:
 
-* [[Image:38998-shot.jpg|right]] There is a Yahoo Widget Engine (Konfabulator) Widget which does much of this (pictured, right).  The primary weakness is that it requires the inclusion of a php file which retrieves data from dotProject via raw SQL instead of using the built in access methods and therefore ignores all permissions.  Information:  http://widgets.yahoo.com/widgets/dotprojectnet-tasktracker
+* [[images/yahoo-widget.jpg]] There is a Yahoo Widget Engine (Konfabulator) Widget which does much of this (pictured, right).  The primary weakness is that it requires the inclusion of a php file which retrieves data from dotProject via raw SQL instead of using the built in access methods and therefore ignores all permissions.  Information:  http://widgets.yahoo.com/widgets/dotprojectnet-tasktracker
 
 *  There is an Eclipse plugin which displays the open Tasks as Todo items in its Todo perspective.  This uses raw SQL statements on the client side which requires database access granted to each user wishing to use the plugin.  Information: http://sourceforge.net/projects/eclipsedotproj/
 
