@@ -22,5 +22,5 @@ The Code Review was performed by [http://sebastian-bergmann.de/ Sebastian Bergma
 
 *  Implementing the missing functions this way is a bad idea.. it creates a case where we have functions that look identical to the core functions but might not perform identically. It may be better to just require the library directly;
 
-[[Category: Code Reviews]]
-[[Category: Proposals]]
+[[Category:Code Reviews]]
+[[Category:Proposals]]
