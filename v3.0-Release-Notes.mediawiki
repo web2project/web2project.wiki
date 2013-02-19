@@ -37,16 +37,16 @@ There are some core metrics that may be of interest to the geekier among us. By 
 ''php phpcpd.php --exclude=../web2project/lib/ --exclude=../web2project/unit_tests/ ../web2project/''
 
 
-*  Lines of Code: 67763 (11229 of comments, 56534 of code)
+*  Lines of Code: 70755 (12123 of comments, 58632 of code)
 *  Overall Cyclomatic Complexity/LoC: 0.09
-*  Classes: 89 (87 Concrete, 2 Abstract)
-**  Lines of Code/Class: 761
+*  Classes: 108 (105 Concrete, 3 Abstract)
+**  Lines of Code/Class: 655
 **  Class Constants: 6
-**  Methods: 806 (47 static, 759 non-static)
-**  Lines of Code/Method: 84
-**  Cyclomatic Complexity/Number of Methods: 7.68
-*  Functions: 215
-*  Constants: 64
-* Test Classes: 13
-**  Test Methods: 486
-*  1.91% duplicated lines of code (~1196)
+**  Methods: 958 (47 static, 911 non-static)
+**  Lines of Code/Method: 73
+**  Cyclomatic Complexity/Number of Methods: 6.29
+*  Functions: 212
+*  Constants: 66
+* Test Classes: 22
+**  Test Methods: 633
+*  1.68% duplicated lines of code (~991)
