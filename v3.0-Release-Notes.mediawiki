@@ -35,8 +35,6 @@ Finally, please remember to mark Feature Requests as requests and not bugs.
 *  [http://bugs.web2project.net/view.php?id=1062 1062] - Calendar - Colours on the calendar
 *  [http://bugs.web2project.net/view.php?id=1061 1061] - Calendar - Add "new event" button to calendar
 *  [http://bugs.web2project.net/view.php?id=1165 1165] - Calendar - add sequence no to edits of events and tasks for externa calendar connectivity (itip/imip)
-*  [http://bugs.web2project.net/view.php?id=1219 1219] - Tasks - Dependencies do not work
-
 
 == Fixes/Bugs Closed ==
 
@@ -56,6 +54,7 @@ Finally, please remember to mark Feature Requests as requests and not bugs.
 *  [http://bugs.web2project.net/view.php?id=1157 1157] - Tasks - Copy project from template failes
 *  [http://bugs.web2project.net/view.php?id=1216 1216] - Gantt Chart Generation - update of dynamic task at wrong 'time'/user action
 *  [http://bugs.web2project.net/view.php?id=1218 1218] - Tasks - can't set date of task while another is dependent on it
+*  [http://bugs.web2project.net/view.php?id=1219 1219] - Tasks - Dependencies do not work
 
 === Everything else ===
 
