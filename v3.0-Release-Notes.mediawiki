@@ -6,7 +6,7 @@ This time around, we have a significantly longer release cycle than normal. With
 
 For the v3.0 Release, the only official distribution site is [https://sourceforge.net/projects/web2project/files/web2Project/v2.3%20Release/ SourceForge].
 
-All Installation instructions  have been moved to the [[Installation]] page. They will no longer be included in the Release Notes.
+All Installation instructions have been moved to the [[Installation]] page. They will no longer be included in the Release Notes.
 
 == Reporting Problems ==
 
@@ -20,9 +20,39 @@ Finally, please remember to mark Feature Requests as requests and not bugs.
 
 == New Features ==
 
+*  [http://bugs.web2project.net/view.php?id=306 306] - Projects - Budgeting Information for Projects - for specific periods of time
+*  [http://bugs.web2project.net/view.php?id=309 309] - Projects - Budgeting Information for Projects - cost types
+*  [http://bugs.web2project.net/view.php?id=311 311] - Projects - Budgeting Information for Projects - Reporting
+*  [http://bugs.web2project.net/view.php?id=357 357] - Project Designer - Set a Default Assignee to new Tasks
+*  [http://bugs.web2project.net/view.php?id=508 508] - Contacts - Contact sorted By First Name only
+*  [http://bugs.web2project.net/view.php?id=655 655] - Calendar - add lastmodified to events (and todo's??) for ical sync
+*  [http://bugs.web2project.net/view.php?id=657 657] - Gantt Chart Generation - Alternating shading on Gantt Charts
+*  [http://bugs.web2project.net/view.php?id=910 910] - Core Infrastructure - put ntotification emails into separate php file for better update handling
+*  [http://bugs.web2project.net/view.php?id=923 923] - Gantt Chart Generation - display gantt dynamic tasks as bold
+*  [http://bugs.web2project.net/view.php?id=936 936] - Cosmetic/Typo - Wider Text Area Custon fields
+*  [http://bugs.web2project.net/view.php?id=967 967] - Files - Files in the projects_tab.view.files.php view does not display files deeper then the first level in the folder tree
+*  [http://bugs.web2project.net/view.php?id=1045 1045] - Forums - Name of user is not showed on posted reply on forum
+*  [http://bugs.web2project.net/view.php?id=1062 1062] - Calendar - Colours on the calendar
+*  [http://bugs.web2project.net/view.php?id=1061 1061] - Calendar - Add "new event" button to calendar
+*  [http://bugs.web2project.net/view.php?id=1165 1165] - Calendar - add sequence no to edits of events and tasks for externa calendar connectivity (itip/imip)
+
+
+
 == Fixes/Bugs Closed ==
 
 == Misc Changes/Improvements ==
+
+*  [http://bugs.web2project.net/view.php?id=940 940] - Projects - Text Area Custom Fields trunk text
+*  [http://bugs.web2project.net/view.php?id=941 941] - Projects - Text and text area fields donÂṀt save 'file path' adresses
+*  [http://bugs.web2project.net/view.php?id=950 950] - Tasks - Unable to assign user through "Edit task" form
+*  [http://bugs.web2project.net/view.php?id=1017 1017] - Tasks - Dynamic tasks sub-level update trouble.
+*  [http://bugs.web2project.net/view.php?id=1027 1027] - Reports - Assigned To users are not generated on pdf printout. "tasklist.php": bug report & fix
+*  [http://bugs.web2project.net/view.php?id=1067 1067] - Translation/Languages - Not all locale data provided
+*  [http://bugs.web2project.net/view.php?id=1149 1149] - Tasks - User column on Task Log shows User ID instead of User Name
+*  [http://bugs.web2project.net/view.php?id=1166 1166] - Gantt Chart Generation - Gantt milestone status based on incorrect date format
+*  [http://bugs.web2project.net/view.php?id=1167 1167] - System Admin - System/ Company Name in System Configuration won't save
+
+
 
 == Open/Known Issues ==
 
