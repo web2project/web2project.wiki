@@ -37,6 +37,7 @@ Finally, please remember to mark Feature Requests as requests and not bugs.
 *  [http://bugs.web2project.net/view.php?id=1165 1165] - Calendar - add sequence no to edits of events and tasks for externa calendar connectivity (itip/imip)
 *  [http://bugs.web2project.net/view.php?id=1219 1219] - Tasks - Dependencies do not work
 
+
 == Fixes/Bugs Closed ==
 
 === Task Dependencies ===
@@ -50,12 +51,11 @@ Finally, please remember to mark Feature Requests as requests and not bugs.
 *  [http://bugs.web2project.net/view.php?id=1022 1022] - Tasks - Wrong start date when checking "Set task start date based on dependency" (timezone related?)
 *  [http://bugs.web2project.net/view.php?id=1033 1033] - Tasks - Dependency Updates = Screwed!
 *  [http://bugs.web2project.net/view.php?id=1088 1088] - Tasks - cannot import dynamic tasks + FIX
+*  [http://bugs.web2project.net/view.php?id=1090 1090] - Projects - after project import no tasks displayed
+*  [http://bugs.web2project.net/view.php?id=1134 1134] - Project Designer - Subtasks not displayed in Dependency list
 *  [http://bugs.web2project.net/view.php?id=1157 1157] - Tasks - Copy project from template failes
 *  [http://bugs.web2project.net/view.php?id=1216 1216] - Gantt Chart Generation - update of dynamic task at wrong 'time'/user action
 *  [http://bugs.web2project.net/view.php?id=1218 1218] - Tasks - can't set date of task while another is dependent on it
-
-
-
 
 === Everything else ===
 
@@ -71,18 +71,26 @@ Finally, please remember to mark Feature Requests as requests and not bugs.
 *  [http://bugs.web2project.net/view.php?id=1222 1222] - Calendar - system timezone bug (hardcoded to UTC)
 *  [http://bugs.web2project.net/view.php?id=1241 1241] - Calendar - dayview: wrong display of events continuing into next day(s)
 
+
 == Misc Changes/Improvements ==
 
 *  [http://bugs.web2project.net/view.php?id=940 940] - Projects - Text Area Custom Fields trunk text
 *  [http://bugs.web2project.net/view.php?id=941 941] - Projects - Text and text area fields donÂṀt save 'file path' adresses
 *  [http://bugs.web2project.net/view.php?id=950 950] - Tasks - Unable to assign user through "Edit task" form
+*  [http://bugs.web2project.net/view.php?id=1003 1003] - Forgot Password Page does not change theme
 *  [http://bugs.web2project.net/view.php?id=1017 1017] - Tasks - Dynamic tasks sub-level update trouble.
 *  [http://bugs.web2project.net/view.php?id=1027 1027] - Reports - Assigned To users are not generated on pdf printout. "tasklist.php": bug report & fix
 *  [http://bugs.web2project.net/view.php?id=1067 1067] - Translation/Languages - Not all locale data provided
+*  [http://bugs.web2project.net/view.php?id=1082 1082] - Core Infrastructure - jQuery stuck on version 1.4.1
 *  [http://bugs.web2project.net/view.php?id=1149 1149] - Tasks - User column on Task Log shows User ID instead of User Name
 *  [http://bugs.web2project.net/view.php?id=1166 1166] - Gantt Chart Generation - Gantt milestone status based on incorrect date format
 *  [http://bugs.web2project.net/view.php?id=1167 1167] - System Admin - System/ Company Name in System Configuration won't save
 *  [http://bugs.web2project.net/view.php?id=1168 1168] - Cosmetic/Typo - System Administration screen layout is messed up
+*  [http://bugs.web2project.net/view.php?id=1175 1175] - Cosmetic/Typo - Additional functions in popups for Department/ Company selections
+*  [http://bugs.web2project.net/view.php?id=1177 1177] - Core Infrastructure - MySQL servers with incorrect charset might break object integrity + proposed fix
+*  [http://bugs.web2project.net/view.php?id=1080 1080] - Translation/Languages - Assorted typo's in EN language strings
+*  [http://bugs.web2project.net/view.php?id=1196 1196] - Projects - The Owner and project_type and project_contacts are not displayed in Project list view
+*  [http://bugs.web2project.net/view.php?id=1223 1223] - System Admin - in sysadmin and installation rename system TZ to server TZ
 
 
 
