@@ -35,10 +35,41 @@ Finally, please remember to mark Feature Requests as requests and not bugs.
 *  [http://bugs.web2project.net/view.php?id=1062 1062] - Calendar - Colours on the calendar
 *  [http://bugs.web2project.net/view.php?id=1061 1061] - Calendar - Add "new event" button to calendar
 *  [http://bugs.web2project.net/view.php?id=1165 1165] - Calendar - add sequence no to edits of events and tasks for externa calendar connectivity (itip/imip)
-
-
+*  [http://bugs.web2project.net/view.php?id=1219 1219] - Tasks - Dependencies do not work
 
 == Fixes/Bugs Closed ==
+
+=== Task Dependencies ===
+
+*  [http://bugs.web2project.net/view.php?id=990 990] - Tasks - Importing tasks when source has dynamic tasks causes dependency issues.
+*  [http://bugs.web2project.net/view.php?id=998 998] - Tasks - Dynamic tasks at
+*  [http://bugs.web2project.net/view.php?id=1000 1000] - Tasks - Issues with Task Dates with Dependencies
+*  [http://bugs.web2project.net/view.php?id=1011 1011] - Tasks - setting dynamic task to be dependent throws php error in addition to red warning message
+*  [http://bugs.web2project.net/view.php?id=1012 1012] - Tasks - child of dynamic tasks can not be dependent on others (doesn't work)
+*  [http://bugs.web2project.net/view.php?id=1013 1013] - Tasks - creating a dependent task does not set its start date acc to dependency
+*  [http://bugs.web2project.net/view.php?id=1022 1022] - Tasks - Wrong start date when checking "Set task start date based on dependency" (timezone related?)
+*  [http://bugs.web2project.net/view.php?id=1033 1033] - Tasks - Dependency Updates = Screwed!
+*  [http://bugs.web2project.net/view.php?id=1088 1088] - Tasks - cannot import dynamic tasks + FIX
+*  [http://bugs.web2project.net/view.php?id=1157 1157] - Tasks - Copy project from template failes
+*  [http://bugs.web2project.net/view.php?id=1216 1216] - Gantt Chart Generation - update of dynamic task at wrong 'time'/user action
+*  [http://bugs.web2project.net/view.php?id=1218 1218] - Tasks - can't set date of task while another is dependent on it
+
+
+
+
+=== Everything else ===
+
+*  [http://bugs.web2project.net/view.php?id=930 930] - Projects - Tabs for various modules aer missing in project view
+*  [http://bugs.web2project.net/view.php?id=982 982] - Gantt Chart Generation - Gantt charts display at UTC regardless of user locale
+*  [http://bugs.web2project.net/view.php?id=1002 1002] - Tasks - % on Progress of Parent tasks not updated when there are nested dynamic tasks
+*  [http://bugs.web2project.net/view.php?id=1028 1028] - Core Infrastructure - Hook Handler Class correction
+*  [http://bugs.web2project.net/view.php?id=1098 1098] - Core Infrastructure - No new user creation after LDAP authentication
+*  [http://bugs.web2project.net/view.php?id=1131 1131] - Core Infrastructure - Using format string with time zone options causes crash in w2p_Utilities_Date
+*  [http://bugs.web2project.net/view.php?id=1146 1146] - Tasks - Timezone issues in Tasks
+*  [http://bugs.web2project.net/view.php?id=1195 1195] - Core Infrastructure - Installer does not write a config.php file
+*  [http://bugs.web2project.net/view.php?id=1220 1220] - Calendar - add event timezone (?) problem
+*  [http://bugs.web2project.net/view.php?id=1222 1222] - Calendar - system timezone bug (hardcoded to UTC)
+*  [http://bugs.web2project.net/view.php?id=1241 1241] - Calendar - dayview: wrong display of events continuing into next day(s)
 
 == Misc Changes/Improvements ==
 
@@ -51,6 +82,7 @@ Finally, please remember to mark Feature Requests as requests and not bugs.
 *  [http://bugs.web2project.net/view.php?id=1149 1149] - Tasks - User column on Task Log shows User ID instead of User Name
 *  [http://bugs.web2project.net/view.php?id=1166 1166] - Gantt Chart Generation - Gantt milestone status based on incorrect date format
 *  [http://bugs.web2project.net/view.php?id=1167 1167] - System Admin - System/ Company Name in System Configuration won't save
+*  [http://bugs.web2project.net/view.php?id=1168 1168] - Cosmetic/Typo - System Administration screen layout is messed up
 
 
 
