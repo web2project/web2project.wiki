@@ -18,8 +18,9 @@ There are three layers of the system that all interact together: the database, t
 
 *  The data table - different from linking or many:many tables - SHOULD be the plural form of the module name: ex: Project -> projects, Task -> tasks;
 *  Fields of the data tables SHOULD be prefixed with the singular form of the module name - ex: project_id, project_name;
-*  Foreign key relationships to other modules SHOULD be named modulename_othermodulename - ex: project_company links that Project to the specified Company, task_project links that Task to the specified Project;
+*  Foreign key relationships to other modules SHOULD be named modulename_othermodulename - ex: project_company links a Project to a specific Company, task_project links a Task to a specific Project;
 *  Field names SHOULD be expressive towards what they are: ex: project_id is the primary key, project_name is the name of the project;
+*  Date or datetime fields should be notes as such: ex: project_end_date vs task_end_datetime
 *  Fields which are enumerated types SHOULD be stored as integers referring to specific System Lookup Values;
 *  Fields which are enumerated types MUST have names which are easily converted to their System Lookup Values - ex: company_type -> CompanyType, project_status -> ProjectStatus, task_priority -> TaskPriority;
 *  ''Linking tables or many:many relationships SHOULD {no conventions here, still a work in progress}.''
