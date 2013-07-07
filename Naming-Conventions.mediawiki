@@ -29,7 +29,7 @@ There are three layers of the system that all interact together: the database, t
 
 *  The class name SHOULD be the singular form of the module name prefixed by the letter C - ex: Departments -> CDepartment, Contacts -> CContact;
 *  A module MAY have subclasses;
-*  The subclass(es) name MUST be the singular form of the module name prefixed by the letter C and then followed by an underscore (_) and singular form of the subclass - ex: File Folders -> CFile_Folder, Task Logs -> CTask_Log;
+*  Subclass(es) name MUST be the singular form of the module name prefixed by the letter C and then followed by an underscore (_) and singular form of the subclass - ex: File Folders -> CFile_Folder, Task Logs -> CTask_Log;
 *  All classes and subclasses MUST respect core web2project permissions and ACLs;
 *  The class's public properties MUST be named identically to its database table's columns - ex: CProject->project_id -> projects/project_id, CForum->forum_name -> forums/forum_name;
 *  The class MAY have protected properties;
@@ -41,7 +41,7 @@ There are three layers of the system that all interact together: the database, t
 == View/Templating ==
 
 *  The module MUST have a file named index.php which usually generates a list table of items;
-*  The module MAY have a file named addedit.php which includes the HTML form to create or edit an item;
+*  The module SHOULD have a file named addedit.php which includes the HTML form to create or edit an item;
 *  The module MAY have a file named view.php which displays all of the information related to an item;
 *  The list table and view.php files SHOULD use the w2p_Output_HTMLHelper to format each data field properly.
 
