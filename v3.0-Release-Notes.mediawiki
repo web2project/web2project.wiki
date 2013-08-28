@@ -243,3 +243,5 @@ There are some core metrics that may be of interest to the geekier among us. By 
 * Test Classes: 22
 **  Test Methods: 633
 *  1.48% duplicated lines of code (~857)
+
+[[Category:Release Notes]]
