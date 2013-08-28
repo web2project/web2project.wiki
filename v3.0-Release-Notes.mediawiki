@@ -231,7 +231,7 @@ There are some core metrics that may be of interest to the geekier among us. By 
 
 
 *  Lines of Code: 70382 (12281 of comments, 58101 of code)
-*  Overall Cyclomatic Complexity/LoC: 0.09
+*  Overall Cyclomatic Complexity/LoC: 0.12
 *  Classes: 108 (105 Concrete, 3 Abstract)
 **  Lines of Code/Class: 199
 **  Class Constants: 6
