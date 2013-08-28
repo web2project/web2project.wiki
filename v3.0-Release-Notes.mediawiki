@@ -1,10 +1,10 @@
-'''Release Date: XXX February 2013'''
+'''Release Date: 28 August 2013'''
 
 This time around, we have a significantly longer release cycle than normal. Within the core team, there were new jobs, conferences, at least one alien abduction, lots of projects, and some travel. Regardless, this is a solid release that includes some major accomplishments.
 
 == Downloading web2project ==
 
-For the v3.0 Release, the only official distribution site is...
+For the v3.0 Release, the only official distribution site is: https://github.com/web2project/web2project/releases
 
 All Installation instructions have been moved to the [[Installation]] page. They will no longer be included in the Release Notes.
 
@@ -32,29 +32,25 @@ Finally, please remember to mark Feature Requests as requests and not bugs.
 *  [http://bugs.web2project.net/view.php?id=936 936] - Cosmetic/Typo - Wider Text Area Custon fields
 *  [http://bugs.web2project.net/view.php?id=967 967] - Files - Files in the projects_tab.view.files.php view does not display files deeper then the first level in the folder tree
 *  [http://bugs.web2project.net/view.php?id=1045 1045] - Forums - Name of user is not showed on posted reply on forum
-*  [http://bugs.web2project.net/view.php?id=1062 1062] - Calendar - Colours on the calendar
+*  [http://bugs.web2project.net/view.php?id=1046 1046] - Projects - Allow new budget section in projects and tasks to be hidden
 *  [http://bugs.web2project.net/view.php?id=1061 1061] - Calendar - Add "new event" button to calendar
+*  [http://bugs.web2project.net/view.php?id=1062 1062] - Calendar - Colours on the calendar
 *  [http://bugs.web2project.net/view.php?id=1165 1165] - Calendar - add sequence no to edits of events and tasks for externa calendar connectivity (itip/imip)
 
 == Fixes/Bugs Closed ==
 
-=== Task Dependencies ===
+=== Task Tracking ===
 
-*  [http://bugs.web2project.net/view.php?id=990 990] - Tasks - Importing tasks when source has dynamic tasks causes dependency issues.
-*  [http://bugs.web2project.net/view.php?id=998 998] - Tasks - Dynamic tasks at
-*  [http://bugs.web2project.net/view.php?id=1000 1000] - Tasks - Issues with Task Dates with Dependencies
-*  [http://bugs.web2project.net/view.php?id=1011 1011] - Tasks - setting dynamic task to be dependent throws php error in addition to red warning message
-*  [http://bugs.web2project.net/view.php?id=1012 1012] - Tasks - child of dynamic tasks can not be dependent on others (doesn't work)
-*  [http://bugs.web2project.net/view.php?id=1013 1013] - Tasks - creating a dependent task does not set its start date acc to dependency
-*  [http://bugs.web2project.net/view.php?id=1022 1022] - Tasks - Wrong start date when checking "Set task start date based on dependency" (timezone related?)
-*  [http://bugs.web2project.net/view.php?id=1033 1033] - Tasks - Dependency Updates = Screwed!
-*  [http://bugs.web2project.net/view.php?id=1088 1088] - Tasks - cannot import dynamic tasks + FIX
-*  [http://bugs.web2project.net/view.php?id=1090 1090] - Projects - after project import no tasks displayed
-*  [http://bugs.web2project.net/view.php?id=1134 1134] - Project Designer - Subtasks not displayed in Dependency list
-*  [http://bugs.web2project.net/view.php?id=1157 1157] - Tasks - Copy project from template failes
-*  [http://bugs.web2project.net/view.php?id=1216 1216] - Gantt Chart Generation - update of dynamic task at wrong 'time'/user action
-*  [http://bugs.web2project.net/view.php?id=1218 1218] - Tasks - can't set date of task while another is dependent on it
-*  [http://bugs.web2project.net/view.php?id=1219 1219] - Tasks - Dependencies do not work
+*  Task Dependencies have been reworked from the ground up - [http://bugs.web2project.net/view.php?id=1000 1000] [http://bugs.web2project.net/view.php?id=1013 1013] [http://bugs.web2project.net/view.php?id=1022 1022] [http://bugs.web2project.net/view.php?id=1033 1033] [http://bugs.web2project.net/view.php?id=1218 1218] [http://bugs.web2project.net/view.php?id=1219 1219] [http://bugs.web2project.net/view.php?id=1251 1251] [http://bugs.web2project.net/view.php?id=1333 1333] [http://bugs.web2project.net/view.php?id=1343 1343]
+
+
+
+
+*  Dynamic Tasks have been reworked from the ground up - [http://bugs.web2project.net/view.php?id=998 998] [http://bugs.web2project.net/view.php?id=1011 1011] [http://bugs.web2project.net/view.php?id=1012 1012] [http://bugs.web2project.net/view.php?id=1017 1017] [http://bugs.web2project.net/view.php?id=1216 1216] [http://bugs.web2project.net/view.php?id=1304 1304] [http://bugs.web2project.net/view.php?id=1319 1319]
+
+
+
+*  Importing Tasks (Project Templating) has been reworked from the ground up - [http://bugs.web2project.net/view.php?id=990 990] [http://bugs.web2project.net/view.php?id=1088 1088] [http://bugs.web2project.net/view.php?id=1090 1090] [http://bugs.web2project.net/view.php?id=1157 1157] [http://bugs.web2project.net/view.php?id=1255 1255] [http://bugs.web2project.net/view.php?id=1327 1327] [http://bugs.web2project.net/view.php?id=1341 1341] [http://bugs.web2project.net/view.php?id=1342 1342] [http://bugs.web2project.net/view.php?id=1344 1344]
 
 === Everything else ===
 
@@ -64,6 +60,7 @@ Finally, please remember to mark Feature Requests as requests and not bugs.
 *  [http://bugs.web2project.net/view.php?id=745 745] - Projects - New project creation error , child project not visible in list of project
 *  [http://bugs.web2project.net/view.php?id=760 760] - Projects - Currency appends EEK after GB pound symbol selected
 *  [http://bugs.web2project.net/view.php?id=790 790] - System Admin - Flashing tooltips in Modules screen
+*  [http://bugs.web2project.net/view.php?id=826 826] - Tasks - Users can see tasks for which they don't have access
 *  [http://bugs.web2project.net/view.php?id=889 889] - Reports - Give subtotals by cost-code for the report "Task Log with Cost Codes"
 *  [http://bugs.web2project.net/view.php?id=890 890] - Calendar - Multiple events created for projects with multiple departments assigned
 *  [http://bugs.web2project.net/view.php?id=929 929] - Reports - Task List report is limited to only show 2 assigned users
@@ -73,7 +70,8 @@ Finally, please remember to mark Feature Requests as requests and not bugs.
 *  [http://bugs.web2project.net/view.php?id=938 938] - Companies - store:check throws error on empty email (not compulsury, therefore allowed)
 *  [http://bugs.web2project.net/view.php?id=939 939] - Project Designer - Project Designer link disappeared after upgrade to 2.4
 *  [http://bugs.web2project.net/view.php?id=947 947] - Core Infrastructure - LDAP authentication fails if the BINDDN is given as a complete DN
-*  [http://bugs.web2project.net/view.php?id=951 951] - System Admin - no write- System Administration, Projects-Use ProjectDesigner to View Projects by Defau
+*  [http://bugs.web2project.net/view.php?id=950 950] - Tasks - Unable to assign user through "Edit task" form
+*  [http://bugs.web2project.net/view.php?id=951 951] - System Admin - no write- System Administration, Projects-Use ProjectDesigner to View Projects by Default
 *  [http://bugs.web2project.net/view.php?id=955 955] - Permissions - Can't remove users after upgrade
 *  [http://bugs.web2project.net/view.php?id=956 956] - User Admin - When creating new user, two users are created
 *  [http://bugs.web2project.net/view.php?id=957 957] - Tasks - Cannot close task - data error
@@ -109,6 +107,7 @@ Finally, please remember to mark Feature Requests as requests and not bugs.
 *  [http://bugs.web2project.net/view.php?id=1024 1024] - PDF Generation - bug description & suggested solution
 *  [http://bugs.web2project.net/view.php?id=1028 1028] - Core Infrastructure - Hook Handler Class correction
 *  [http://bugs.web2project.net/view.php?id=1032 1032] - Core Infrastructure - last remaining DBQuery in core
+*  [http://bugs.web2project.net/view.php?id=1134 1134] - Project Designer - Subtasks not displayed in Dependency list
 *  [http://bugs.web2project.net/view.php?id=1036 1036] - Forums - view pdf file in Forum is blocked by "denied access ..." even if Admin
 *  [http://bugs.web2project.net/view.php?id=1037 1037] - Tasks - in Tasks\"tasks per user": Non-functioning of checkboxes.
 *  [http://bugs.web2project.net/view.php?id=1038 1038] - Forums - bug fix: Editing of Forum posts randomly not possible
@@ -194,6 +193,9 @@ Finally, please remember to mark Feature Requests as requests and not bugs.
 *  [http://bugs.web2project.net/view.php?id=1241 1241] - Calendar - dayview: wrong display of events continuing into next day(s)
 *  [http://bugs.web2project.net/view.php?id=1245 1245] - Projects - Cannot sort any column in Projects View
 
+1272	3	Tasks	minor	resolved (caseydk)	2013-03-17	FIX: On task view the 'Time Worked' field does not specify the unit (hours)
+
+
 == Misc Changes/Improvements ==
 
 *  [http://bugs.web2project.net/view.php?id=940 940] - Projects - Text Area Custom Fields trunk text
@@ -214,31 +216,30 @@ Finally, please remember to mark Feature Requests as requests and not bugs.
 *  [http://bugs.web2project.net/view.php?id=1196 1196] - Projects - The Owner and project_type and project_contacts are not displayed in Project list view
 *  [http://bugs.web2project.net/view.php?id=1223 1223] - System Admin - in sysadmin and installation rename system TZ to server TZ
 
-
-
 == Open/Known Issues ==
 
 *  If you upgrade from dotProject, you may have an oddity with your default theme/display as the name has changed.  If this happens, edit your preferences, change to one of the existing themes, and save.
+*  If you have nested dynamic (roll up) tasks, the parent/root dynamic task may get an odd percent complete. We're still tracking down the cause.
 
 == System Metrics ==
 
 There are some core metrics that may be of interest to the geekier among us. By running the commands below, we get the metrics below (web2project is my base w2p directory):
 
-''php phploc.php --count-tests --exclude=../web2project/lib ../web2project/''
+''php phploc.php --count-tests --exclude ../web2project/lib ../web2project/''
 
 ''php phpcpd.php --exclude=../web2project/lib/ --exclude=../web2project/unit_tests/ ../web2project/''
 
 
-*  Lines of Code: 70755 (12123 of comments, 58632 of code)
+*  Lines of Code: 70382 (12281 of comments, 58101 of code)
 *  Overall Cyclomatic Complexity/LoC: 0.09
 *  Classes: 108 (105 Concrete, 3 Abstract)
-**  Lines of Code/Class: 655
+**  Lines of Code/Class: 199
 **  Class Constants: 6
-**  Methods: 958 (47 static, 911 non-static)
-**  Lines of Code/Method: 73
-**  Cyclomatic Complexity/Number of Methods: 6.29
+**  Methods:1634 (48 static, 1586 non-static)
+**  Lines of Code/Method: 16
+**  Cyclomatic Complexity/Number of Methods: 2.41
 *  Functions: 212
-*  Constants: 66
+*  Constants: 75
 * Test Classes: 22
 **  Test Methods: 633
-*  1.68% duplicated lines of code (~991)
+*  1.48% duplicated lines of code (~857)
