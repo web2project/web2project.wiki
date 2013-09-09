@@ -1,4 +1,4 @@
-'''Release Date: 28 August 2013'''
+'''Release Date: 09 September 2013'''
 
 This time around, we have a significantly longer release cycle than normal. Within the core team, there were new jobs, conferences, at least one alien abduction, lots of projects, and some travel. Regardless, this is a solid release that includes some major accomplishments.
 
