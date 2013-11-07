@@ -16,23 +16,22 @@ To enable this (and older Event Queue) within your system, set up a "cronjob" (o
 
 '''Step by step example of setting a Task scheduler job in WINDOWS environment: 
 '''
- a. go to http://users.ugent.be/~bpuype/wget/ and download wget 1.11.4 from that link; you can download wget
-    from other sources too; 
- b. copy wget.exe inside the /WINDOWS folder; 
- c. go to Control Panel / Scheduled Tasks 
- d. click Add Scheduled Task 
- e. on this interface for program selection choose Browse ....and point to /Windows/wget.exe 
- f. On the 2nd interface let the name "wget" or choose your own; select option: Daily 
- g. 3rd interface: Set hour - most likely in the morning (8:00 for example); 
+# go to http://users.ugent.be/~bpuype/wget/ and download wget 1.11.4 from that link; you can download wget from other sources too; 
+# copy wget.exe inside the /WINDOWS folder; 
+# go to Control Panel / Scheduled Tasks 
+# click Add Scheduled Task 
+# on this interface for program selection choose Browse ....and point to /Windows/wget.exe 
+# On the 2nd interface let the name "wget" or choose your own; select option: Daily 
+# 3rd interface: Set hour - most likely in the morning (8:00 for example); 
     Perform this task: Every day; 
     Start date: you may leave the current date or go for a previous one; 
- h. 4th interface: User: Administrator account of the server/PC and insert appropriate password; 
- i. 5th interface: Open advanced properties .....and click Finish;
+# 4th interface: User: Administrator account of the server/PC and insert appropriate password; 
+# 5th interface: Open advanced properties .....and click Finish;
     Don't worry if you missed this step; you can always go to Control Panel/Scheduled Tasks select the task 
     you named "wget" or whatever was the name, right click on it and select properties; 
- j. On the Properties interface, first window, RUN line must be: 
+# On the Properties interface, first window, RUN line must be: 
     '''C://WINDOWS/wget.exe wget -O - -q http://<web2project_installation_folder>/queuescanner.php''' 
- k. Click Apply; you insert the password again for the Administrator account; click OK 
+# Click Apply; you insert the password again for the Administrator account; click OK 
 
   
 After that, you should start receiving e-mails for the tasks which have the due/overdue date equal with the date you setup 
