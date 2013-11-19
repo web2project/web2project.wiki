@@ -2,7 +2,10 @@
 
 == Explanation ==
 
-The '''hook_cron''' method opens a module class to interact with activities which are Schedule-able.  At the time of this writing, this is only used to modify update keys in the Contacts module, other modules - including Add Ons - could implement it also.  One suggested area for use is the Event Queue and email reminders which are still implemented the old ways.
+The '''hook_cron''' method opens a module class to interact with activities which are Schedule-able.  
+The method has no parameters: CClass::hook_cron() (by comparison to implementations in some of the classes).
+
+At the time of this writing, this is only used to modify update keys in the Contacts module, other modules - including Add Ons - could implement it also.  One suggested area for use is the Event Queue and email reminders which are still implemented the old ways.
 
 To enable this (and older Event Queue) within your system, set up a "cronjob" (on Linux, Unix, or OS X) or "Scheduled Task" (in Windows) to perform the following:
 
