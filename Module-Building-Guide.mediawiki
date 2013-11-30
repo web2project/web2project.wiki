@@ -373,12 +373,9 @@ Assuming these files are named properly, the core web2project engine will automa
 
 ----
 
-----
-
 = Testing Strategy =
 
 ''We haven't figured out a good testing strategy for Add On modules, if you find one, please let us know.''
-
 
 [[Category:Proposals]]
 [[Category:Add On Modules]]
