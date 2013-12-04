@@ -1,1 +1,1 @@
-placeholder
+View the latest version here: http://wiki.web2project.net/index.php?title=Module_Building_Guide
