@@ -1,1 +1,1 @@
-View the latest version here: http://wiki.web2project.net/index.php?title=Module_Building_Guide
+View the latest version here: http://wiki.web2project.net/index.php?title=Category:Module_Building_Guide
