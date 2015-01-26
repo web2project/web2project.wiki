@@ -22,4 +22,9 @@ with
 
 ### Potential Use Cases
 1. Recovery of data from a corrupted password set
-2. Use in a trusted LAN environment and for testing 
+2. Use in a trusted LAN environment and for testing
+
+## Key Locations
+1. **config** table has the values
+2. **includes/config.php** has the db credentials
+3. **users.user_password** has the MD5 of password above (or the bcrypt salted value in normal install).
